@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayoubi Jewelers | 21K & 22K Gold Jewelry · Dallas, TX</title>
+<meta name="description" content="Ayoubi Jewelers: 21K and 22K gold jewelry in Dallas, Texas. Bridal sets, Arabic name necklaces, bangles, Islamic pendants and gifts. Live gold rate. Launching soon.">
+<meta property="og:title" content="Ayoubi Jewelers: 21K & 22K Gold · Dallas">
+<meta property="og:description" content="Bridal sets, Arabic name necklaces, bangles and gifts in 21K & 22K gold. Launching soon.">
+<meta property="og:image" content="https://ayoubijewelers.com/assets/logo-light.png">
+<meta property="og:url" content="https://ayoubijewelers.com/">
+<meta name="theme-color" content="#fffdf8">
+<link rel="icon" href="assets/logo-light.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --white: #ffffff;
+    --bg: #fffdf8;
+    --cream: #faf4e8;
+    --panel: #ffffff;
+    --ink: #1e1910;
+    --muted: #6e6455;
+    --gold: #b8892b;
+    --gold-text: #a07419;
+    --gold-grad: linear-gradient(120deg, #f6dc8f 0%, #dcaa45 35%, #b98523 60%, #e7c260 85%, #f8e3a0 100%);
+    --gold-ink: linear-gradient(120deg, #c99a34 0%, #a8771a 45%, #d6a743 75%, #9c6d12 100%);
+    --line: rgba(184, 137, 43, 0.28);
+    --shadow: 0 10px 30px rgba(120, 90, 30, 0.08);
+    --serif: "Cormorant Garamond", serif;
+    --sans: "Inter", system-ui, sans-serif;
+  }
+  [lang="ar"] { --serif: "Amiri", serif; --sans: "Tajawal", system-ui, sans-serif; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+  /* Announcement + gold rate bar */
+  .announce { background: var(--gold-grad); color: #2a1d06; text-align: center; font-size: 13px; font-weight: 600; letter-spacing: .06em; padding: 8px 16px; }
+  .ratebar { background: var(--cream); border-bottom: 1px solid var(--line); font-size: 13px; }
+  .ratebar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 9px; padding-bottom: 9px; }
+  .rates { display: flex; gap: 10px; flex-wrap: wrap; }
+  .rate-chip { background: var(--white); border: 1px solid var(--line); border-radius: 4px; padding: 4px 12px; white-space: nowrap; }
+  .rate-chip b { color: var(--muted); font-weight: 500; margin-inline-end: 6px; }
+  .rate-chip span { color: var(--gold-text); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .rate-meta { color: var(--muted); font-size: 12px; white-space: nowrap; }
+  .lang-btn { background: var(--white); border: 1px solid var(--line); color: var(--ink); border-radius: 4px; padding: 4px 12px; cursor: pointer; font-family: "Tajawal", var(--sans); font-size: 13px; }
+  .lang-btn:hover { border-color: var(--gold); color: var(--gold-text); }
+
+  /* Header */
+  header { background: rgba(255,255,255,.96); backdrop-filter: blur(6px); position: sticky; top: 0; z-index: 20; border-bottom: 1px solid var(--line); }
+  .brand { text-align: center; padding: 18px 0 8px; font-family: "Cormorant Garamond", serif; font-size: 26px; letter-spacing: .3em; color: var(--ink); }
+  .brand .g { background: var(--gold-ink); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 600; }
+  nav ul { list-style: none; display: flex; justify-content: center; gap: 30px; padding: 6px 0 14px; flex-wrap: wrap; }
+  nav a { font-size: 13.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 500; transition: color .15s; }
+  nav a:hover { color: var(--gold-text); }
+  [lang="ar"] nav a { text-transform: none; letter-spacing: 0; font-size: 15px; }
+
+  /* Hero */
+  .hero { background: radial-gradient(70% 90% at 50% 20%, #fff 0%, #fbf3e2 60%, #f6ead2 100%); text-align: center; padding: 50px 0 84px; position: relative; overflow: hidden; }
+  .hero img { width: min(600px, 90vw); height: auto; display: block; margin: 0 auto; position: relative; z-index: 1; }
+  .hero .arabic-line { font-family: "Amiri", serif; font-size: clamp(24px, 4vw, 34px); color: var(--gold-text); margin-top: 18px; position: relative; z-index: 1; }
+  .hero p.lead { max-width: 580px; margin: 14px auto 0; color: var(--muted); font-size: 18px; position: relative; z-index: 1; }
+  .badge { display: inline-block; margin-top: 26px; padding: 7px 18px; background: var(--white); border: 1px solid var(--line); border-radius: 999px; font-size: 12.5px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold-text); font-weight: 600; position: relative; z-index: 1; }
+  [lang="ar"] .badge { letter-spacing: 0; font-size: 15px; }
+  .ctas { margin-top: 28px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; position: relative; z-index: 1; }
+  .btn { display: inline-block; font-weight: 600; font-size: 15px; padding: 15px 30px; border-radius: 4px; letter-spacing: .03em; transition: transform .15s, border-color .15s, color .15s, box-shadow .15s; }
+  .btn-gold { background: var(--gold-grad); color: #2a1d06; box-shadow: 0 6px 18px rgba(184,137,43,.28); }
+  .btn-gold:hover { transform: translateY(-1px); box-shadow: 0 10px 24px rgba(184,137,43,.36); }
+  .btn-ghost { background: var(--white); border: 1px solid var(--gold); color: var(--gold-text); }
+  .btn-ghost:hover { background: var(--cream); }
+
+  /* Sections */
+  section { padding: 90px 0; border-top: 1px solid var(--line); background: var(--bg); }
+  section.alt { background: var(--cream); }
+  .title { text-align: center; margin-bottom: 46px; }
+  .title .orn { display: flex; align-items: center; justify-content: center; gap: 18px; }
+  .title .orn::before, .title .orn::after { content: ""; flex: 1 1 0; max-width: 70px; min-width: 14px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+  .title .orn::after { transform: scaleX(-1); }
+  .title .orn h2 { flex: 0 1 auto; }
+  .title h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(30px, 5vw, 46px); color: var(--ink); }
+  .title p { color: var(--muted); margin-top: 6px; }
+
+  /* Collections */
+  .cats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .cat { position: relative; background: linear-gradient(180deg, #fff 0%, #fdf8ee 100%); border: 1px solid var(--line); border-radius: 8px; padding: 44px 20px 30px; text-align: center; overflow: hidden; box-shadow: var(--shadow); transition: border-color .2s, transform .2s, box-shadow .2s; }
+  .cat::before { content: ""; position: absolute; inset: 8px; border: 1px solid rgba(184,137,43,.14); border-radius: 5px; pointer-events: none; }
+  .cat:hover { border-color: var(--gold); transform: translateY(-3px); box-shadow: 0 16px 36px rgba(120,90,30,.14); }
+  .cat .ar { font-family: "Amiri", serif; font-size: 46px; line-height: 1.3; background: var(--gold-ink); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 700; }
+  .cat .ar.long { font-size: 36px; }
+  .cat h3 { font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 24px; margin-top: 10px; color: var(--ink); }
+  .cat p { font-size: 14px; color: var(--muted); margin-top: 4px; }
+  [lang="ar"] .cat h3 { font-family: "Tajawal", sans-serif; font-weight: 500; font-size: 20px; }
+
+  /* Gold rate table */
+  .rate-table { max-width: 720px; margin: 0 auto; background: var(--white); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; box-shadow: var(--shadow); }
+  .rate-row { display: grid; grid-template-columns: 1fr 1fr 1fr; padding: 18px 26px; border-top: 1px solid var(--line); align-items: center; }
+  .rate-row:first-child { border-top: 0; background: var(--gold-grad); color: #2a1d06; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+  [lang="ar"] .rate-row:first-child { letter-spacing: 0; font-size: 14px; }
+  .rate-row .k { font-family: "Cormorant Garamond", serif; font-size: 26px; font-weight: 600; color: var(--gold-text); }
+  .rate-row .v { font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--ink); }
+  .rate-row .pur { color: var(--muted); font-size: 14px; }
+  .rate-note { text-align: center; color: var(--muted); font-size: 13.5px; margin-top: 16px; }
+  .formula { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; margin-top: 40px; font-family: var(--serif); font-size: clamp(20px, 3vw, 28px); }
+  .formula .t { padding: 12px 20px; border: 1px solid var(--line); border-radius: 6px; background: var(--white); box-shadow: var(--shadow); }
+  .formula .op { color: var(--gold); }
+
+  /* Trust */
+  .trust { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .trust div { padding-inline-start: 18px; border-inline-start: 2px solid var(--gold); }
+  .trust h4 { font-size: 16.5px; font-weight: 600; margin-bottom: 4px; color: var(--ink); }
+  .trust p { font-size: 14.5px; color: var(--muted); }
+
+  /* Bridal banner */
+  .bridal { background: radial-gradient(80% 120% at 50% 0%, #fff 0%, #f8ecd3 70%, #f2e1bd 100%); text-align: center; }
+  .bridal .ar-big { font-family: "Amiri", serif; font-size: clamp(40px, 7vw, 68px); background: var(--gold-ink); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 700; line-height: 1.3; }
+  .bridal h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(30px, 5vw, 46px); margin-top: 6px; color: var(--ink); }
+  .bridal p { color: var(--muted); max-width: 540px; margin: 10px auto 0; }
+
+  footer { background: var(--white); border-top: 1px solid var(--line); padding: 44px 0 34px; text-align: center; }
+  footer img { width: 170px; display: block; margin: 0 auto 16px; }
+  footer .links { display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; font-size: 14px; color: var(--muted); }
+  footer .links a:hover { color: var(--gold-text); }
+  footer small { display: block; margin-top: 18px; color: #9a8f7e; font-size: 12.5px; }
+
+  /* Floating DM button */
+  .float-dm { position: fixed; inset-inline-end: 20px; bottom: 20px; z-index: 30; background: var(--gold-grad); color: #2a1d06; font-weight: 600; font-size: 14px; padding: 13px 20px; border-radius: 999px; box-shadow: 0 8px 24px rgba(120,90,30,.3); display: flex; align-items: center; gap: 8px; }
+  .float-dm svg { width: 18px; height: 18px; }
+
+  @media (max-width: 900px) {
+    .cats { grid-template-columns: repeat(2, 1fr); }
+    .trust { grid-template-columns: 1fr; }
+    nav ul { gap: 18px; }
+  }
+  @media (max-width: 560px) {
+    header { position: static; }
+    .ratebar .wrap { flex-wrap: wrap; justify-content: center; }
+    .rate-meta { display: none; }
+    .rate-chip { padding: 3px 8px; font-size: 12px; }
+    .brand { font-size: 19px; letter-spacing: .2em; padding-top: 14px; }
+    nav ul { gap: 4px 16px; padding-bottom: 12px; }
+    nav a { font-size: 12px; }
+    .hero { padding: 30px 0 64px; }
+    .hero p.lead { font-size: 16.5px; }
+    .btn { width: 100%; }
+    .cats { grid-template-columns: 1fr 1fr; gap: 12px; }
+    .cat { padding: 30px 12px 22px; }
+    .cat .ar { font-size: 34px; }
+    .cat .ar.long { font-size: 26px; }
+    .cat h3 { font-size: 19px; }
+    .cat p { display: none; }
+    .rate-row { padding: 14px 16px; }
+    .rate-row .k { font-size: 22px; }
+    .rate-row .v { font-size: 17px; }
+    section { padding: 66px 0; }
+    .float-dm span { display: none; }
+    .float-dm { padding: 14px; }
+  }
+
+  /* ===== Mixed black + white theme (Yasini-style) ===== */
+  .ratebar { background: #000; border-bottom: 1px solid rgba(226,178,76,.35); }
+  .rate-chip { background: #111; border-color: rgba(226,178,76,.4); }
+  .rate-chip b { color: #cfc3ad; }
+  .rate-chip span { color: #e8bd5a; }
+  .rate-meta { color: #a89c86; }
+  .lang-btn { background: #111; color: #f3e7c8; border-color: rgba(226,178,76,.4); }
+  .lang-btn:hover { color: #e8bd5a; border-color: #e8bd5a; }
+
+  header { background: #fff; }
+  .brand { padding-bottom: 14px; }
+  nav { background: #000; border-top: 2px solid #c9982f; }
+  nav ul { padding: 12px 0; }
+  nav a { color: #e8bd5a; font-weight: 500; }
+  nav a:hover { color: #fff; }
+
+  #collections { background: #f4f2ee; }
+  .cat { background: #fff; border: 2px solid #d6aa4e; border-radius: 4px; padding: 10px 10px 0; box-shadow: 0 6px 18px rgba(0,0,0,.06); }
+  .cat::before { display: none; }
+  .cat .tile { border: 1px solid #ecdcb6; border-radius: 2px; padding: 30px 10px 26px; background: radial-gradient(90% 90% at 50% 30%, #fff 0%, #fbf5e8 100%); }
+  .cat h3 { background: var(--gold-grad); color: #2a1d06; font-family: var(--sans); font-weight: 700; font-size: 13.5px; letter-spacing: .1em; text-transform: uppercase; margin: 10px 0 10px; padding: 12px 8px; border-radius: 3px; }
+  [lang="ar"] .cat h3 { letter-spacing: 0; font-size: 15px; text-transform: none; }
+  .cat p { margin-top: 8px; }
+
+  #gold-rate { background: #000; border-top: 0; }
+  #gold-rate .title h2 { color: #fff; }
+  #gold-rate .title p, #gold-rate .rate-note { color: #b3a68f; }
+  #gold-rate .rate-table { background: #0e0c09; border-color: rgba(226,178,76,.35); box-shadow: none; }
+  #gold-rate .rate-row { border-color: rgba(226,178,76,.2); }
+  #gold-rate .rate-row .k { color: #e8bd5a; }
+  #gold-rate .rate-row .v { color: #fff; }
+  #gold-rate .rate-row .pur { color: #a89c86; }
+  #gold-rate .formula .t { background: #0e0c09; border-color: rgba(226,178,76,.35); color: #f3e7c8; box-shadow: none; }
+
+  footer { background: #000; border-top: 2px solid #c9982f; }
+  footer img { mix-blend-mode: lighten; }
+  footer .links { color: #cfc3ad; }
+  footer .links a:hover { color: #e8bd5a; }
+  footer small { color: #7d7262; }
+  @media (max-width: 560px) {
+    .cat { padding: 8px 8px 0; }
+    .cat .tile { padding: 22px 6px 18px; }
+    .cat h3 { font-size: 11.5px; padding: 10px 4px; letter-spacing: .06em; }
+  }
+</style>
+</head>
+<body>
+
+<div class="announce" data-i18n="announce">Launching soon in Dallas · Insured shipping across the USA</div>
+
+<div class="ratebar">
+  <div class="wrap">
+    <div class="rates" aria-live="polite">
+      <div class="rate-chip"><b>24K</b><span class="r24">—</span></div>
+      <div class="rate-chip"><b>22K</b><span class="r22">—</span></div>
+      <div class="rate-chip"><b>21K</b><span class="r21">—</span></div>
+    </div>
+    <div class="rate-meta"><span data-i18n="perGram">Spot gold per gram</span> · <span class="updated"></span></div>
+    <button class="lang-btn" id="langBtn">العربية</button>
+  </div>
+</div>
+
+<header>
+  <div class="brand"><span class="g">AYOUBI</span> · JEWELERS</div>
+  <nav>
+    <ul>
+      <li><a href="#collections" data-i18n="navBridal">Bridal</a></li>
+      <li><a href="#collections" data-i18n="navNecklaces">Necklaces</a></li>
+      <li><a href="#collections" data-i18n="navBangles">Bangles</a></li>
+      <li><a href="#collections" data-i18n="navNames">Arabic Names</a></li>
+      <li><a href="#collections" data-i18n="navKids">Kids</a></li>
+      <li><a href="#gold-rate" data-i18n="navRate">Gold Rate</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <img src="assets/logo-light.png" alt="Ayoubi Jewelers: Timeless elegance. Rooted in tradition.">
+      <div class="arabic-line">ذهب عيار ٢١ و ٢٢</div>
+      <p class="lead" data-i18n="lead">21K &amp; 22K gold for weddings, Eid, and every moment worth remembering. Made in Dallas, crafted to be passed down.</p>
+      <div class="badge" data-i18n="soon">Launching Soon</div>
+      <div class="ctas">
+        <a class="btn btn-gold" href="https://ig.me/m/ayoubijewelers" target="_blank" rel="noopener" data-i18n="ctaDm">Message Us to Order</a>
+        <a class="btn btn-ghost" href="#gold-rate" data-i18n="ctaRate">Today's Gold Rate</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="collections">
+    <div class="wrap">
+      <div class="title">
+        <div class="orn"><h2 data-i18n="colTitle">Our Collections</h2></div>
+        <p data-i18n="colSub">Pure 21K and 22K gold, made for the moments that matter.</p>
+      </div>
+      <div class="cats">
+        <a class="cat" href="https://ig.me/m/ayoubijewelers" target="_blank" rel="noopener">
+          <div class="tile"><div class="ar">شبكة</div></div>
+          <h3 data-i18n="c1">Bridal Sets</h3>
+          <p data-i18n="c1d">Shabka, mahr and wedding-day sets</p>
+        </a>
+        <a class="cat" href="https://ig.me/m/ayoubijewelers" target="_blank" rel="noopener">
+          <div class="tile"><div class="ar">قلادة</div></div>
+          <h3 data-i18n="c2">Necklaces</h3>
+          <p data-i18n="c2d">Chains and statement pieces</p>
+        </a>
+        <a class="cat" href="https://ig.me/m/ayoubijewelers" target="_blank" rel="noopener">
+          <div class="tile"><div class="ar">أساور</div></div>
+          <h3 data-i18n="c3">Bangles</h3>
+          <p data-i18n="c3d">Classic and engraved bangles</p>
+        </a>
+        <a class="cat" href="https://ig.me/m/ayoubijewelers" target="_blank" rel="noopener">
+          <div class="tile"><div class="ar">اسمك</div></div>
+          <h3 data-i18n="c4">Arabic Name Necklaces</h3>
+          <p data-i18n="c4d">Your name in Arabic or English</p>
+        </a>
+        <a class="cat" href="https://ig.me/m/ayoubijewelers" target="_blank" rel="noopener">
+          <div class="tile"><div class="ar long">آية الكرسي</div></div>
+          <h3 data-i18n="c5">Islamic Pendants</h3>
+          <p data-i18n="c5d">Ayat al-Kursi, Allah and Quran pendants</p>
+        </a>
+        <a class="cat" href="https://ig.me/m/ayoubijewelers" target="_blank" rel="noopener">
+          <div class="tile"><div class="ar">أطفال</div></div>
+          <h3 data-i18n="c6">Kids &amp; Baby</h3>
+          <p data-i18n="c6d">Baby bracelets, earrings and gifts</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="gold-rate" class="alt">
+    <div class="wrap">
+      <div class="title">
+        <div class="orn"><h2 data-i18n="rateTitle">Today's Gold Rate</h2></div>
+        <p data-i18n="rateSub">Live spot price per gram, updated every minute.</p>
+      </div>
+      <div class="rate-table">
+        <div class="rate-row"><div data-i18n="thKarat">Karat</div><div data-i18n="thPurity">Purity</div><div data-i18n="thPrice">Per Gram (USD)</div></div>
+        <div class="rate-row"><div class="k">24K</div><div class="pur">99.9%</div><div class="v r24">—</div></div>
+        <div class="rate-row"><div class="k">22K</div><div class="pur">91.6%</div><div class="v r22">—</div></div>
+        <div class="rate-row"><div class="k">21K</div><div class="pur">87.5%</div><div class="v r21">—</div></div>
+        <div class="rate-row"><div class="k">18K</div><div class="pur">75.0%</div><div class="v r18">—</div></div>
+      </div>
+      <p class="rate-note" data-i18n="rateNote">Reference spot value of the gold content only. Jewelry prices also include a making charge.</p>
+      <div class="formula">
+        <span class="t" data-i18n="fW">Weight (g)</span><span class="op">×</span>
+        <span class="t" data-i18n="fR">Today's Rate</span><span class="op">+</span>
+        <span class="t" data-i18n="fM">Making Charge</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="trust">
+        <div><h4 data-i18n="t1">Weighed on camera</h4><p data-i18n="t1d">See every piece on the scale before you buy.</p></div>
+        <div><h4 data-i18n="t2">Karat stamped</h4><p data-i18n="t2d">Every piece is stamped 21K or 22K, as the law requires.</p></div>
+        <div><h4 data-i18n="t3">Insured shipping</h4><p data-i18n="t3d">Fully insured, signature-required delivery across the U.S.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bridal">
+    <div class="wrap">
+      <div class="ar-big">ألف مبروك</div>
+      <h2 data-i18n="brTitle">Planning a Wedding?</h2>
+      <p data-i18n="brSub">Shabka and mahr sets made to order. Message us for a private consultation and we'll help you build the set within your budget.</p>
+      <div class="ctas">
+        <a class="btn btn-gold" href="https://ig.me/m/ayoubijewelers" target="_blank" rel="noopener" data-i18n="brCta">Book a Consultation</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="assets/logo-temp.png" alt="Ayoubi Jewelers">
+  <div class="links">
+    <a href="https://instagram.com/ayoubijewelers" target="_blank" rel="noopener">Instagram @ayoubijewelers</a>
+    <a href="mailto:ayoubisjewelers@gmail.com">ayoubisjewelers@gmail.com</a>
+    <span data-i18n="city">Dallas, Texas</span>
+  </div>
+  <small>© 2026 Ayoubi Jewelers</small>
+</footer>
+
+<a class="float-dm" href="https://ig.me/m/ayoubijewelers" target="_blank" rel="noopener" aria-label="Message us on Instagram">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+  <span data-i18n="float">Message us</span>
+</a>
+
+<script>
+  // ---- Live gold rate (spot XAU/USD per troy ounce) ----
+  const OZ = 31.1035;
+  const fmt = n => '$' + n.toFixed(2);
+  async function loadRate() {
+    try {
+      const r = await fetch('https://api.gold-api.com/price/XAU', { cache: 'no-store' });
+      const d = await r.json();
+      const g = d.price / OZ;
+      const set = (cls, v) => document.querySelectorAll(cls).forEach(el => el.textContent = fmt(v));
+      set('.r24', g * 0.999); set('.r22', g * 0.916); set('.r21', g * 0.875); set('.r18', g * 0.75);
+      const t = new Date(d.updatedAt || Date.now());
+      document.querySelector('.updated').textContent = t.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+    } catch (e) { /* keep placeholders if the feed is unreachable */ }
+  }
+  loadRate(); setInterval(loadRate, 60000);
+
+  // ---- English / Arabic toggle ----
+  const AR = {
+    announce: 'قريباً في دالاس · شحن مؤمَّن لجميع الولايات الأمريكية',
+    perGram: 'سعر الذهب للغرام',
+    navBridal: 'العرائس', navNecklaces: 'القلائد', navBangles: 'الأساور', navNames: 'أسماء بالعربي', navKids: 'الأطفال', navRate: 'سعر الذهب',
+    lead: 'ذهب عيار ٢١ و ٢٢ للأعراس والأعياد وكل لحظة تستحق أن تُذكر. من دالاس، مصنوع ليُورَّث جيلاً بعد جيل.',
+    soon: 'الافتتاح قريباً',
+    ctaDm: 'راسلنا للطلب', ctaRate: 'سعر الذهب اليوم',
+    colTitle: 'مجموعاتنا', colSub: 'ذهب خالص عيار ٢١ و ٢٢ للحظات المهمة.',
+    c1: 'أطقم العرائس', c1d: 'الشبكة والمهر وأطقم يوم الزفاف',
+    c2: 'القلائد', c2d: 'سلاسل وقطع مميزة',
+    c3: 'الأساور', c3d: 'أساور كلاسيكية ومنقوشة',
+    c4: 'قلائد الأسماء', c4d: 'اسمك بالعربي أو الإنجليزي',
+    c5: 'تعليقات إسلامية', c5d: 'آية الكرسي ولفظ الجلالة',
+    c6: 'الأطفال والمواليد', c6d: 'أساور وأقراط وهدايا للمواليد',
+    rateTitle: 'سعر الذهب اليوم', rateSub: 'السعر الفوري للغرام، يُحدَّث كل دقيقة.',
+    thKarat: 'العيار', thPurity: 'النقاء', thPrice: 'سعر الغرام (دولار)',
+    rateNote: 'قيمة مرجعية لمحتوى الذهب فقط. أسعار المجوهرات تشمل أيضاً أجرة الصنعة.',
+    fW: 'الوزن (غرام)', fR: 'سعر اليوم', fM: 'أجرة الصنعة',
+    t1: 'الوزن أمام الكاميرا', t1d: 'شاهد كل قطعة على الميزان قبل الشراء.',
+    t2: 'مختوم بالعيار', t2d: 'كل قطعة مختومة بعيار ٢١ أو ٢٢ حسب القانون.',
+    t3: 'شحن مؤمَّن', t3d: 'توصيل مؤمَّن بالكامل مع التوقيع عند الاستلام.',
+    brTitle: 'تخطط لزفاف؟', brSub: 'أطقم الشبكة والمهر حسب الطلب. راسلنا لاستشارة خاصة ونساعدك في اختيار الطقم المناسب لميزانيتك.', brCta: 'احجز استشارة',
+    city: 'دالاس، تكساس', float: 'راسلنا'
+  };
+  const EN = {};
+  document.querySelectorAll('[data-i18n]').forEach(el => EN[el.dataset.i18n] = el.innerHTML);
+  let lang = 'en';
+  document.getElementById('langBtn').addEventListener('click', () => {
+    lang = lang === 'en' ? 'ar' : 'en';
+    const dict = lang === 'ar' ? AR : EN;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-i18n]').forEach(el => { if (dict[el.dataset.i18n]) el.innerHTML = dict[el.dataset.i18n]; });
+    document.getElementById('langBtn').textContent = lang === 'ar' ? 'English' : 'العربية';
+  });
+</script>
+</body>
+</html>
